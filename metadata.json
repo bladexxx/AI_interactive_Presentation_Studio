@@ -1,0 +1,7 @@
+{
+  "name": "AI Interactive Presentation Studio",
+  "description": "An application that generates an interactive, narrated slideshow from a simple script and allows real-time Q&A.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
